@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ data.full_name }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/template1.css') }}">
+</head>
+<body>
+
+  <!-- Modern Gradient Header -->
+  <header class="top-header">
+    <h1>{{ data.full_name }}</h1>
+  </header>
+
+  <div class="resume">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-section">
+        <h3>Contact</h3>
+        {% if data.email %}<p><strong>Email:</strong> {{ data.email }}</p>{% endif %}
+        {% if data.phone %}<p><strong>Phone:</strong> {{ data.phone }}</p>{% endif %}
+        {% if data.location %}<p><strong>Address:</strong> {{ data.location }}</p>{% endif %}
+        {% if data.linkedin %}<p><strong>LinkedIn:</strong> <a href="{{ data.linkedin }}">{{ data.linkedin }}</a></p>{% endif %}
+        {% if data.github %}<p><strong>GitHub:</strong> <a href="{{ data.github }}">{{ data.github }}</a></p>{% endif %}
+      </div>
+
+      {% if data.skills %}
+      <div class="sidebar-section">
+        <h3>Skills</h3>
+        <ul class="skills-list">
+          {% if data.skills is string %}
+            {% for skill in data.skills.split(',') %}
+              <li>{{ skill.strip() }}</li>
+            {% endfor %}
+          {% else %}
+            {% for skill in data.skills %}
+              <li>{{ skill }}</li>
+            {% endfor %}
+          {% endif %}
+        </ul>
+      </div>
+      {% endif %}
+
+      {% if data.languages %}
+      <div class="sidebar-section">
+        <h3>Languages</h3>
+        <ul>
+          {% for lang in data.languages %}
+          <li>{{ lang }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      {% if data.intro %}
+      <section>
+        <h3>Professional Summary</h3>
+        <p>{{ data.intro }}</p>
+      </section>
+      {% endif %}
+
+      {% if data.experience %}
+      <section>
+        <h3>Experience</h3>
+        <p>{{ data.experience }}</p>
+      </section>
+      {% endif %}
+
+      {% if data.education %}
+      <section>
+        <h3>Education</h3>
+        <p>{{ data.education }}</p>
+      </section>
+      {% endif %}
+
+      {% if data.certifications %}
+      <section>
+        <h3>Certifications</h3>
+        <ul>
+          {% for cert in data.certifications %}
+          <li>{{ cert }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+    </main>
+  </div>
+
+</body>
+</html>

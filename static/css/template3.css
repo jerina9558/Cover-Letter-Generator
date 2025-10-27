@@ -1,0 +1,134 @@
+/* ====== Global Reset ====== */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  background: #f3f5f9;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ====== Header ====== */
+.top-header {
+  background-color: #6b4c3b; /* deep brown */
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 26px;
+  letter-spacing: 1px;
+  width: 100%;
+  margin: 0;
+}
+
+/* ====== Resume Container ====== */
+.resume {
+  display: flex;
+  max-width: 1000px;
+  width: 100%;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 0;
+  flex-grow: 1;
+}
+
+/* ====== Sidebar ====== */
+.sidebar {
+  width: 40%;
+  background: #8d6e58; /* lighter brown for good contrast with header */
+  color: #fff; /* white text */
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.sidebar-section {
+  margin-bottom: 25px;
+}
+
+.sidebar h3 {
+  color: #fff;
+  border-bottom: 2px solid #e6d5c3; /* subtle beige line */
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  font-size: 17px;
+  text-transform: uppercase;
+}
+
+.sidebar p,
+.sidebar li {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #f9f9f9; /* light text for readability */
+}
+
+.sidebar a {
+  color: #ffe9d1; /* soft beige for links */
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+/* ====== Main Content ====== */
+.main-content {
+  width: 70%;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.main-content section {
+  margin-bottom: 25px;
+}
+
+.main-content h3 {
+  color: #8d6e58;
+  border-bottom: 2px solid #6b4c3b;
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+
+.main-content p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ====== Skills (Bullet Style) ====== */
+.skills-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 10px 0;
+  display: block;
+}
+
+.skills-list li {
+  background: none;
+  color: #222;
+  padding: 4px 0;
+  border-radius: 0;
+  font-size: 15px;
+  text-align: left;
+}
+
+/* ====== Print Optimization ====== */
+@media print {
+  body {
+    background: white;
+    height: auto;
+    overflow: visible;
+  }
+  .resume {
+    box-shadow: none;
+    border-radius: 0;
+    margin: 0;
+  }
+}

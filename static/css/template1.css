@@ -1,0 +1,129 @@
+/* ====== Global Reset ====== */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  background: #f3f5f9;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ====== Blue Header ====== */
+.top-header {
+  background-color: #0b4f9c;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 26px;
+  letter-spacing: 1px;
+  width: 100%;
+  margin: 0;
+}
+
+/* ====== Resume Container ====== */
+.resume {
+  display: flex;
+  max-width: 1000px;
+  width: 100%;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 0;
+  flex-grow: 1;
+}
+
+/* ====== Sidebar ====== */
+.sidebar {
+  width: 30%;
+  background: #e9eef5;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.sidebar-section {
+  margin-bottom: 25px;
+}
+
+.sidebar h3 {
+  color: #0b4f9c;
+  border-bottom: 2px solid #0b4f9c;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  font-size: 17px;
+  text-transform: uppercase;
+}
+
+.sidebar p,
+.sidebar li {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.sidebar a {
+  color: #0b4f9c;
+  text-decoration: none;
+}
+
+/* ====== Main Content ====== */
+.main-content {
+  width: 70%;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.main-content section {
+  margin-bottom: 25px;
+}
+
+.main-content h3 {
+  color: #0b4f9c;
+  border-bottom: 2px solid #0b4f9c;
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+
+.main-content p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ====== Skills ====== */
+/* ====== Skills (Bullet Style) ====== */
+.skills-list {
+  list-style-type: disc;   /* Adds bullets */
+  padding-left: 20px;      /* Indents bullets nicely */
+  margin: 10px 0;
+  display: block;          /* Switch from grid to normal list */
+}
+
+.skills-list li {
+  background: none;        /* Remove the blue background */
+  color: #222;             /* Normal text color */
+  padding: 4px 0;
+  border-radius: 0;
+  font-size: 15px;
+  text-align: left;
+}
+
+/* ====== Print Optimization ====== */
+@media print {
+  body {
+    background: white;
+    height: auto;
+    overflow: visible;
+  }
+  .resume {
+    box-shadow: none;
+    border-radius: 0;
+    margin: 0;
+  }
+}
